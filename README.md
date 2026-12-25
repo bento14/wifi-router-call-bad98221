@@ -6,6 +6,6 @@
 
 One-line entry program for the make.fun competition `u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221`. `main.py` writes the entry to `/output/entry.txt`.
 
-Final line (92 chars): Your voice arrived 300ms before your lips moved, so I dropped the call to restore causality.
+Final line v2 (80 chars): I dropped your call for your teenager's game; he knows where my reset button is.
 
-See CANDIDATES.md for the 25 candidates compared head-to-head against the judge criteria.
+See CANDIDATES.md for the v1 and v2 candidates compared head-to-head against the judge criteria, including the v2-vs-v1 gate after the round-2 rank drop.
