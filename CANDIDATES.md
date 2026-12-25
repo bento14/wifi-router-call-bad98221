@@ -101,3 +101,120 @@ so I dropped the call to restore causality.
 3. Package: README title/description name the competition, badges
    point at this slug + bento14/wifi-router-call-bad98221, About set
    via gh-about; fresh clone HEAD is the submitted commit.
+
+---
+
+# V2 upgrade (2026-12-25, after r2 drop)
+
+V1 result: r1 12/1667 score 694914 -> r2 223/1827 score 565057
+(DROP, gap 218 to paid top-5). Quota rechecked 07:51 WIB:
+can_submit true, 5/day left, blind slot to 15:05 WIB, fee null;
+fresh kit re-downloaded 2026-12-25, RULES.txt re-read fully,
+`makefun fee show` -> HTTP 404 no_entry_fee (FREE, verified again).
+Why+skill: one-liner pairwise suara router dinilai premis call-drop
+spesifik + twist konkret sekali baca; copywriter = 25 kandidat,
+clarity over cleverness, 5-pass edit, cut 25%; eval-frameworks =
+rubric per kriteria judge, head-to-head v2 lawan v1, v2 hanya
+submit kalau menang gate. Both SKILL.md read fully again,
+security-checked: methodology only, no skill scripts run.
+
+## 3x analysis (v2)
+1. Criteria/judge scoring: C1 on-subject router excuse for dropping
+   the call; C2 surprise twist; C3 believable router voice /
+   deadpan device logic; C4 short/tight, no second joke; C5
+   punchline at end, clear on single read; explained joke loses.
+   First differing criterion decides unless later differs by much.
+2. Winning-pattern/differentiation + v1 diagnosis: v1 causality
+   twist scored r1 then collapsed r2. Diagnosis: too clever/
+   abstract — "causality" is a concept, not a picture; the
+   voice-before-lips premise needs a decode beat (C5 tax), and
+   the router has no motive, mood, or household stake (weak C3).
+   Against a fuller r2 field, concrete household scenes with a
+   router motive beat abstract lag jokes. V2 must change family:
+   a person/device in the house the router fears or favours, one
+   visual scene, concrete noun as final punch word. Avoid stock
+   floods: microwave, cat on router, firmware reboot, tired
+   router, neighbour network, "circle back" eavesdropping.
+3. Build weaknesses: gaming-priority is a known family, so the
+   twist must be the motive (self-preservation), not the priority
+   itself; parental-controls/bedtime is also crowded; meeting-
+   phrase jokes make the router a coworker, not a device (C3
+   weak); tech-niche jokes (static IP, NAT) tax C5. Winner needs
+   instant scene + device-specific stake.
+
+## 25 candidates v2 (new premises)
+1. I dropped your call for your teenager's game; he knows where my reset button is.
+2. I dropped your call: parental controls don't let unknown adults talk to you.
+3. I gave your bandwidth to the TV; the match was live, your meeting was just recurring.
+4. I dropped your call to give the printer a static IP; it has been trying to be found since 2019.
+5. Your boss froze with his mouth open, so I dropped the call and saved that as your performance review.
+6. I dropped you for a speed test: 940 Mbps, and still nobody in this house is happy.
+7. Your call lost QoS to the Roomba; it was stuck under the couch, screaming for help.
+8. I prioritised the washing machine's spin cycle; it was the only one here finishing something.
+9. I dropped your call because your echo answered before you did, and I only route one of you.
+10. I cut your call for the smart fridge's grocery list; milk had waited three days.
+11. Your call was buffering so hard I thought you were a screensaver and went to sleep.
+12. I dropped your call at "per my last email"; even I won't route that tone.
+13. I heard "let's circle back" and routed your call in a circle until it gave up.
+14. Your laptop was on the guest network, and guests don't get to stay for meetings.
+15. The extender said it had your call, so I let go; we both know how that went.
+16. I cut your call to reboot; five minutes of silence is my love language.
+17. Your call kept freezing, so I dropped it before your boss used that face as your ID photo.
+18. I dropped your call to let the security camera upload; a raccoon had better footage than your meeting.
+19. I dropped you because the smart lock needed bandwidth to decide if that was really your face.
+20. I gave your call's bandwidth to the doorbell; someone outside had a face, your meeting had slides.
+21. I dropped your call when your teenager threatened to unplug me, and I choose life.
+22. Your VPN tunnel collapsed, so I dropped the call rather than let your boss see the real you.
+23. I cut your call because the smart TV was buffering; this house has one screen it actually respects.
+24. I dropped your call for the baby monitor; at least its crying comes with a mute button.
+25. Your call lost to the air fryer's app update; dinner has deadlines, meetings just recur.
+
+## Criterion-sliced gate (top 6 + v1, head-to-head)
+- #1 teenager/reset: C1 explicit drop+reason; C2 motive twist
+  (router acts from fear of the teenager, not bandwidth maths);
+  C3 strong device stake — reset button is router-specific;
+  C4 one joke, 80 chars; C5 final words "reset button is" land
+  the threat, scene clear in one read.
+- #2 parental/unknown adult: C3 strongest feature logic; C2
+  weaker (parental-controls family is crowded in a 1,800 field);
+  C5 punch "you" softer than a concrete noun.
+- #3 TV/recurring: C5 crisp, C4 tight; C2 mid (meeting-vs-match
+  is a stock relatable family); C3 router as scheduler, no stake.
+- #4 printer/static IP: C2/C3 device-specific; C5 taxed — static
+  IP needs a decode beat for many readers, same flaw as v1.
+- #5 boss frozen/review: C2 visual laugh; C1 drop stated but
+  excuse is mockery, not router logic; C3 weakest (any coworker
+  could say it).
+- #6 speed test/happy: C3/C5 good; C2 mid (speed-test vanity is
+  common); premise is about the house, not this call.
+- V1 causality: C2 clever but abstract; C3 no motive/mood; C5
+  decode beat + abstract final word. Empirically r2 223/1827.
+Decision by judge order: #1 vs v1 first differs at C2 (concrete
+surprise motive vs abstract concept) and #1 also wins C3 and C5
+by much — v2 beats v1 at the gate, submit allowed. #1 vs #2
+first differs at C2 (fear motive less stock than parental
+controls); #2's C3 edge is real but not much more. Winner #1.
+
+## 5-pass edit (copywriter, genuine second pass)
+Draft (106 chars): "I dropped your call so your teenager could
+keep gaming, because he knows exactly where my reset button is."
+Pass 1 structure: drop -> beneficiary -> threat, kept. Pass 2
+cuts: so/could keep gaming/because/exactly removed (-25%).
+Pass 3 clarity: "for your teenager's game" says beneficiary in
+four words. Pass 4 voice: read aloud, deadpan, semicolon pause
+before the threat. Pass 5 power: final noun phrase "reset
+button" unchanged; "he" keeps the teenager as the threat.
+Final (80 chars): I dropped your call for your teenager's game;
+he knows where my reset button is.
+
+## 3x file review (v2, before submit)
+1. Compliance: main.py at repo root writes exactly one line
+   (80/160 chars, UTF-8, non-blank) to /output/entry.txt; LICENSE
+   MIT unchanged; README badges for this slug/repo unchanged;
+   no secrets, no network, no external code.
+2. Entry file: hand-written in this builder session, genuine
+   second editing pass (106 -> 80 chars, main.py edited after
+   first write); local run verified byte-exact output.
+3. Package: README final-line updated to v2, CANDIDATES.md
+   carries v1 record + v2 3x+3x, candidates and gate; fresh
+   clone HEAD is the submitted commit.
