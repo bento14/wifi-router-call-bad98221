@@ -1,7 +1,7 @@
 """Write the one-line entry for u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221 to /output/entry.txt."""
 import os
 
-ENTRY = "Your voice arrived 300ms before your lips moved, so I dropped the call to restore causality."
+ENTRY = "I dropped your call for your teenager's game; he knows where my reset button is."
 
 
 def main() -> None:
